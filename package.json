@@ -1,0 +1,12 @@
+{
+  "name": "azota-proctor-sim",
+  "version": "1.0.0",
+  "description": "Mobile web app mô phỏng chế độ giám sát thi trực tuyến kiểu Azota",
+  "scripts": {
+    "dev": "npx --yes serve -l 3000 .",
+    "start": "npx --yes serve -l 3000 .",
+    "check": "node --check app.js"
+  },
+  "keywords": ["azota", "proctoring", "exam", "mobile", "pwa"],
+  "license": "MIT"
+}

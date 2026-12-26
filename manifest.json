@@ -1,0 +1,11 @@
+{
+  "name": "Azota Giám Sát (Mô phỏng)",
+  "short_name": "Azota Sim",
+  "description": "Ứng dụng mobile mô phỏng chế độ giám sát thi trực tuyến kiểu Azota",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7fb",
+  "theme_color": "#1e6fff",
+  "icons": []
+}
