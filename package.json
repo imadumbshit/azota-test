@@ -7,6 +7,17 @@
     "start": "npx --yes serve -l 3000 .",
     "check": "node --check app.js"
   },
-  "keywords": ["azota", "proctoring", "exam", "mobile", "pwa"],
-  "license": "MIT"
+  "keywords": [
+    "azota",
+    "proctoring",
+    "exam",
+    "mobile",
+    "pwa"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^8.7.2",
+    "@capacitor/core": "^9.2.1"
+  }
 }
